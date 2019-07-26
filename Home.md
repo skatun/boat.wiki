@@ -18,7 +18,8 @@ We currently live on a 42 feet sailboat, [Rainbow 42](https://www.villanda.no/),
 # On the market
 So obviously there is no such a boat on the market yet however that does not mean we can not take inspiration from whats out there.
 
-* [SunReef] (https://www.sunreef-yachts.com/en/supreme-68-power)
-* [Silent Yachts] (https://www.silent-yachts.com/silent55/)
+* [SunReef](https://www.sunreef-yachts.com/en/supreme-68-power)
+* [Silent Yachts](https://www.silent-yachts.com/silent55/)
+* [Bavaria](https://www.bavariayachts.com/en-uk/catamarans/nautitech-line/nautitech-47-power/highlights/)
 
 
