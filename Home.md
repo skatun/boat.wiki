@@ -21,5 +21,6 @@ So obviously there is no such a boat on the market yet however that does not mea
 * [SunReef](https://www.sunreef-yachts.com/en/supreme-68-power)
 * [Silent Yachts](https://www.silent-yachts.com/silent55/)
 * [Bavaria](https://www.bavariayachts.com/en-uk/catamarans/nautitech-line/nautitech-47-power/highlights/)
+* [Torqeedo](https://www.torqeedo.com/en/products/inboards)
 
 
