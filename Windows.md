@@ -1,0 +1,1 @@
+Sample figure of a [window](https://drive.google.com/file/d/1OZUVTmpwJfnUdA6oTteheK0W_OSOSVBT/view?usp=sharing)
