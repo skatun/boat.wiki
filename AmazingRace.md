@@ -1,3 +1,25 @@
+#Todo
+Attach handles 
+Install cables to Inverter
+Install diesel Heater
+Install vent on septic tank
+Install valve on septic
+
+#To Buy
+Backing Oven
+New hatch
+Aluminium Profiles
+Decking
+Bamboo Ceiling
+Ceiling insulation
+
+#Septic
+|Function|Valve 1|valve 2| Motor|Switch
+|---|---|---|---|---|
+|Pee to ocean|Open|Closed|Toilet|Left|
+|Shit to tank|Closed|Closed|Toilet|Right|
+|Shit to ocean|Open|Open|Tank|Fuse|
+
 # 230 V Fusebox
 |Fuse #|Label|Pipe|Size|
 |---|---|---|---|
