@@ -14,7 +14,8 @@ Bamboo Ceiling
 Ceiling insulation
 
 #Septic
-|Function|Valve 1|valve 2| Motor|Switch
+
+|Function|Valve 1|valve 2| Motor|Switch|
 |---|---|---|---|---|
 |Pee to ocean|Open|Closed|Toilet|Left|
 |Shit to tank|Closed|Closed|Toilet|Right|
