@@ -1,17 +1,17 @@
-#Todo
-Attach handles 
-Install cables to Inverter
-Install diesel Heater
-Install vent on septic tank
-Install valve on septic
+# Todo
+* Attach handles 
+* Install cables to Inverter
+* Install diesel Heater
+* Install vent on septic tank
+* Install valve on septic
 
-#To Buy
-Backing Oven
-New hatch
-Aluminium Profiles
-Decking
-Bamboo Ceiling
-Ceiling insulation
+# To Buy
+* Backing Oven
+* New hatch
+* Aluminium Profiles
+* Decking
+* Bamboo Ceiling
+* Ceiling insulation
 
 #Septic
 
