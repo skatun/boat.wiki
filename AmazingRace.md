@@ -25,17 +25,17 @@
 |Fuse #|Label|Pipe|Size|
 |---|---|---|---|
 |1|Main|A|16|
-|2||B||
-|3||C||
-|4||D||
+|2||B|16|
+|3||C|16|
+|4||D|6|
 |5|Dehumidifier|E|10|
-|6||F||
-|7||G||
-|8||H||
-|9||I||
-|10||J||
-|11||K||
-|12|Lights|L|3|
+|6||F|3|
+|7||G|10|
+|8||H|6|
+|9||I|sail lid|3|
+|10|big lids|J|3|
+|11||K|16|
+|12|Lights|L|6|
 
 # 12 V Fusebox
 |Fuse #|Label|Pipe|
