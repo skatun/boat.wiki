@@ -13,7 +13,7 @@
 * Bamboo Ceiling
 * Ceiling insulation
 
-#Septic
+# Septic
 
 |Function|Valve 1|valve 2| Motor|Switch|
 |---|---|---|---|---|
@@ -25,24 +25,24 @@
 |Fuse #|Label|Pipe|Size|
 |---|---|---|---|
 |1|Main|A|16|
-|2||B|16|
-|3||C|16|
-|4||D|6|
+|2|Dishwasher|B|16|
+|3|WaterHeater|C|16|
+|4|Spare|D|6|
 |5|Dehumidifier|E|10|
 |6||F|3|
 |7||G|10|
 |8||H|6|
 |9||I|sail lid|3|
 |10|big lids|J|3|
-|11||K|16|
+|11|Oven and Fridge|K|16|
 |12|Lights|L|6|
 
 # 12 V Fusebox
 |Fuse #|Label|Pipe|
 |---|---|---|
-|1||A|
-|2||B|
-|3||C|
+|1|Main|A|
+|2|Toilet|B|
+|3|Small pumps|C|
 |4||D|
 |5||E|
 |6||F|
@@ -54,17 +54,34 @@
 |12||L|
 
 # Combined
+## 12V
 |Fuse #|Label|Pipe|
 |---|---|---|
-|1||A|
-|2||B|
-|3||C|
-|4||D|
-|5||E|
-|6||F|
-|7||G|
-|8||H|
-|9||I|
+|1|Main|A|
+|2|Anchor winch|B|
+|3|Autopilot|C|
+|4|Solcelle|D|
+|5|Wind turbine|E|
+|6|GPS Antenna|F|
+|7|Motor switch|G|
+|8|Navigation Light|H|
+|9|Light Targa|I|
+|10||J|
+|11||K|
+|12||L|
+
+## 230V
+|Fuse #|Label|Pipe|
+|---|---|---|
+|1|Main|A|
+|2|Ventilation Supply|B|
+|3|Ventilation Control|C|
+|4|Fusebox Front|D|
+|5|Bedroom Starbord|E|
+|6|Bedroom Port|F|
+|7|Outlet Starbord|G|
+|8|Outlet Port|H|
+|9|Outside Outlet|I|
 |10||J|
 |11||K|
 |12||L|
