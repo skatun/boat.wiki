@@ -71,17 +71,17 @@
 |12||L|
 
 ## 230V
-|Fuse #|Label|Pipe|
-|---|---|---|
-|1|Main|A|
-|2|Ventilation Supply|B|
-|3|Ventilation Control|C|
-|4|Fusebox Front|D|
-|5|Bedroom Starbord|E|
-|6|Bedroom Port|F|
-|7|Outlet Starbord|G|
-|8|Outlet Port|H|
-|9|Outside Outlet|I|
-|10||J|
-|11||K|
-|12||L|
+|Fuse #|Label|Pipe|Size|
+|---|---|---|---|
+|1|Main|A|16|
+|2|Inverter Out|B|10|
+|3|Inverter In|B|10|
+|4|Ventilation Supply|C|10|
+|5|Fusebox Front|D|16|
+|6|Bedroom Starbord|E|16|
+|7|Bedroom Port|F|16|
+|8|Outlet Starbord|G|16|
+|9|Outlet Port|H|16|
+|10|Outside Outlet|I|16|
+|11||J|16|
+|12||K|16|
