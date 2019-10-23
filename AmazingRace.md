@@ -36,12 +36,13 @@
 
 
 # To Buy
-* Backing Oven |120Eur|https://www.saturn.de/de/product/_gastroback-42814-design-bistro-ofen-bake-grill-2478328.html|
+* ~~Backing Oven |120Eur|https://www.saturn.de/de/product/_gastroback-42814-design-bistro-ofen-bake-grill-2478328.html|~~
 * New hatch
 * Aluminium Profiles
 * Decking
 * Bamboo Ceiling
 * Ceiling insulation
+* Speakers
 
 # Septic
 
