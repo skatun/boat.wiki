@@ -1,9 +1,39 @@
 # Todo
-* Attach handles 
+* ~~Attach handles~~ 
 * Install cables to Inverter
 * Install diesel Heater
 * Install vent on septic tank
 * Install valve on septic
+* Install Faucet Bathroom
+* Install outlets on ventilation
+* Install amplifier
+* Install speakers
+* Connect aft navigation light
+* Install outlet for Oven
+* Install fan for oven
+* Install Sonoff power meter
+* Install oven
+* Change bathroom floor
+* Install Faucet in bathroom
+* Oil bamboo
+* Install drain in bathroom
+* Install buttons for toilet
+* Check dehumidifier
+* Install pipe from demudifier
+* connect water to faucet
+* Install spare outlet below dishwasher
+* Install trim around dishwasher
+* Fix gasket around door
+* Program ceiling light
+* Make bed in aft
+* Install styrofoam wall in back
+* Install hatches
+* Fix Stanchions 
+* Install Targa
+* Install windows
+* Insulate ceiling
+* Install bamboo in ceiling
+
 
 # To Buy
 * Backing Oven |120Eur|https://www.saturn.de/de/product/_gastroback-42814-design-bistro-ofen-bake-grill-2478328.html|
