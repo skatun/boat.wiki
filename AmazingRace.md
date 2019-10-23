@@ -52,7 +52,7 @@
 |Shit to tank|Closed|Closed|Toilet|Right|
 |Shit to ocean|Open|Open|Tank|Fuse|
 
-![Toilet](/boat/blob/master/AmazingRace/Documentation/Toilet.png)
+![Toilet](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Toilet.png)
 
 # 230 V Fusebox
 |Fuse #|Label|Pipe|Size|
