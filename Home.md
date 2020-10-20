@@ -26,5 +26,19 @@ So obviously there is no such a boat on the market yet however that does not mea
 
 # Sketches so far
 
+https://www.campstuff.no/fiamma-70-l-universal-vanntank.html?gclid=CjwKCAjwlbr8BRA0EiwAnt4MTkOz5_zrWgW3r2OkzJa-Hvqdp-HliF6hINuHTGU730ZEX4etoE8YQBoCcegQAvD_BwE
+
+https://www.waveinn.com/nautical-fishing/plastimo-flexible-triangular/136224294/p
+
+https://webshop.nettbaat.no/categories/-toaletter-og-septikutstyr
+
+https://caravan.no/Produkt/1/50009/X-trem-isolator-Reimo-1x2-m-tykkelse-18-mm-2000x1000-mm
+
+https://www.waveinn.com/nautical-fishing/nuova-rade-bora-with-pump/1223796/p?utm_source=google_products&utm_medium=merchant&id_producte=1251727&country=no&gclid=CjwKCAjwlbr8BRA0EiwAnt4MTsCCiykorTvO8Ku-j1tcOFNOjuR3WnRkLPp3liQYF9xtBLiiyS0JTxoCeHgQAvD_BwE&gclsrc=aw.ds
+
+
+
+
+
 
 
