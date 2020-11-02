@@ -4,7 +4,7 @@
 * Install diesel Heater
 * Install vent on septic tank
 * Install valve on septic
-* Install Faucet Bathroom
+* ~~Install Faucet Bathroom~~
 * Install outlets on ventilation
 * Install amplifier
 * Install speakers
@@ -12,14 +12,13 @@
 * Install outlet for Oven
 * Install fan for oven
 * Install Sonoff power meter
-* Install oven
+* ~~Install oven~~
 * Change bathroom floor
-* Install Faucet in bathroom
 * Oil bamboo
 * Install drain in bathroom
 * Install buttons for toilet
 * Check dehumidifier
-* Install pipe from demudifier
+* Install pipe from dehumidifier
 * connect water to faucet
 * Install spare outlet below dishwasher
 * Install trim around dishwasher
@@ -33,6 +32,14 @@
 * Install windows
 * Insulate ceiling
 * Install bamboo in ceiling
+* Install dual battery panel
+* Install TV cast
+* Install water separator
+* Install bimini
+* Fix spinnaker boom
+* Fix kicker boom
+* Wash ropes
+* Install led navigation light
 
 
 # To Buy
