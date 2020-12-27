@@ -61,6 +61,9 @@
 
 ![Toilet](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Toilet.png)
 
+# Insulation
+https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-converted-vans
+
 # 230 V Fusebox
 |Fuse #|Label|Pipe|Size|
 |---|---|---|---|
