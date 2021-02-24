@@ -1,6 +1,12 @@
 # Todo
 * ~~Attach handles~~ 
 * Install cables to Inverter
+* Install battery selector
+* install oil pump
+* Install inverter shorepower switch
+* Install as current meter
+* Install dc current meter
+* Install water seperator
 * Install diesel Heater
 * Install vent on septic tank
 * Install valve on septic
