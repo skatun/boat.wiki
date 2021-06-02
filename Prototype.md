@@ -15,6 +15,8 @@ Ekstra lang: 635mm
 
 https://www.google.com/url?sa=i&url=https%3A%2F%2Fbaatplassen.no%2Fi%2Ftopic%2F131144-98-mod-ficht-ram-115-har-den-lang-eller-kort-stamme-se-bilde%2F&psig=AOvVaw0E5QWCw1_yfZvJhPJsjOo7&ust=1622207974814000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLCr8-T56fACFQAAAAAdAAAAABAE
 
+### Seat
+https://marineproducts.net/folding-rear-bench-seat-square-corners/
 
 ### dieseltank
 
