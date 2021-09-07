@@ -139,3 +139,7 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 
 
 # Motor
+
+# Openhabian
+MasterUser: oh_boat pwd:hollywood
+
