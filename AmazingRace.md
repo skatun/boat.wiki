@@ -69,6 +69,12 @@
 https://tasmota.github.io/docs/devices/Sonoff-4CH-Pro/
 
 
+### Tasmota setting for gray water tank
+SetOption114 1
+setoption1 1
+setoption13 1
+
+
 # Insulation
 https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-converted-vans
 
