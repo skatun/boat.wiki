@@ -59,7 +59,7 @@
 
 # Bilge
 ![Bilge pump](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Plumbing/pump.png)
-
+A - Red B - Blue C - Black D - Green E -Yellow
 
 # Septic
 
