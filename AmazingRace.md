@@ -69,7 +69,8 @@
 |Shit to tank|Closed|Closed|Toilet|Right|
 |Shit to ocean|Open|Open|Tank|Fuse|
 
-![Toilet](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Toilet.png)
+![Toilet](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Plumbing/Toilet.png)
+
 https://tasmota.github.io/docs/devices/Sonoff-4CH-Pro/
 
 
