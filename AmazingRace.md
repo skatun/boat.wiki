@@ -57,6 +57,12 @@
 * ~~Ceiling insulation |130 EUR|https://www.ebay.de/itm/Kaiflex-10m-selbstklebend-10mm-w-Armaflex-Aeroflex-10-Meter/351978250063?_trkparms=aid%3D555018%26algo%3DPL.SIM%26ao%3D1%26asc%3D60275%26meid%3Da3d2004d95774d35a1decf912d84b594%26pid%3D100005%26rk%3D6%26rkt%3D12%26mehot%3Dag%26sd%3D143251212892%26itm%3D351978250063%26pmt%3D1%26noa%3D0%26pg%3D2047675&_trksid=p2047675.c100005.m1851|~~
 * Speakers
 
+
+
+# Window
+https://svviolethour.com/2020/01/21/how-to-replace-frameless-acrylic-windows-on-a-boat/
+
+
 # Bilge
 ![Bilge pump](https://github.com/skatun/boat/blob/master/AmazingRace/Documentation/Plumbing/pump.png)
 A - Red B - Blue C - Black D - Green E -Yellow
