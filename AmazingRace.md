@@ -160,3 +160,6 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 # Openhabian
 MasterUser: oh_boat pwd:hollywood
 
+http://openhabian:8080/basicui/app?sitemap=amazingRace
+http://openhabian:8080/basicui/app?sitemap=amazingRaceAdmin
+
