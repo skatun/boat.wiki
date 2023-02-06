@@ -1,5 +1,5 @@
 # Welcome to the boat wiki!
-We currently live on a 42 feet sailboat, [Rainbow 42](https://www.villanda.no/), which has been completely rebuilt as fast cruising yacht. However this is not ideal for our purposes, but pretty close for whats doable for us with a mono-hull on the market within our budget. So we have decided to built and design our own boat. Which is a massive undertaking, hence we count on people on the web to point us in the right direction such as on the [boatdesign forum](https://www.boatdesign.net/threads/foldable-catamaran.61436/).
+We did live on a 42 feet sailboat, [Rainbow 42](https://www.villanda.no/), which has been completely rebuilt as fast cruising yacht. However this is not ideal for our purposes, but pretty close for whats doable for us with a mono-hull on the market within our budget. So we have decided to build and design our own boat. Which is a massive undertaking, hence we count on people on the web to point us in the right direction such as on the [boatdesign forum](https://www.boatdesign.net/threads/foldable-catamaran.61436/).
 
 # Requirements
 * Needs to be less then 50 feet
