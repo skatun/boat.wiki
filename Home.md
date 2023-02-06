@@ -22,7 +22,7 @@ So obviously there is no such a boat on the market yet however that does not mea
 * [Silent Yachts](https://www.silent-yachts.com/silent55/)
 * [Bavaria](https://www.bavariayachts.com/en-uk/catamarans/nautitech-line/nautitech-47-power/highlights/)
 * [Torqeedo](https://www.torqeedo.com/en/products/inboards)
-* [fountaine-pajot] (https://www.fountaine-pajot.com/)
+* [fountaine-pajot](https://www.fountaine-pajot.com/)
 
 # Sketches so far
 
