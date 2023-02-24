@@ -1,6 +1,3 @@
 * AIS316L 41NOK/kg
 * AL6082 37NOK/kg
-BF409060
-Bjørkefiner BB/BB 909 x 606 x 4 mm
-
-103NOK
+* BF409060 Bjørkefiner BB/BB 909 x 606 x 4 mm 103NOK
