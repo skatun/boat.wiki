@@ -25,6 +25,10 @@ So obviously there is no such a boat on the market yet however that does not mea
 * [fountaine-pajot](https://www.fountaine-pajot.com/)
 
 # Sketches so far
+## 3D Files
+https://kovacsv.hu/3dviewer.net/#model=https://raw.githubusercontent.com/skatun/boat/master/SmallPowerCat/3Dfiles/2023_02_24_complete.stp
+
+# Ideas
 
 https://www.campstuff.no/fiamma-70-l-universal-vanntank.html?gclid=CjwKCAjwlbr8BRA0EiwAnt4MTkOz5_zrWgW3r2OkzJa-Hvqdp-HliF6hINuHTGU730ZEX4etoE8YQBoCcegQAvD_BwE
 
