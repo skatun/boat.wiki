@@ -55,8 +55,6 @@
 * Decking
 * Bamboo Ceiling
 * ~~Ceiling insulation |130 EUR|https://www.ebay.de/itm/Kaiflex-10m-selbstklebend-10mm-w-Armaflex-Aeroflex-10-Meter/351978250063?_trkparms=aid%3D555018%26algo%3DPL.SIM%26ao%3D1%26asc%3D60275%26meid%3Da3d2004d95774d35a1decf912d84b594%26pid%3D100005%26rk%3D6%26rkt%3D12%26mehot%3Dag%26sd%3D143251212892%26itm%3D351978250063%26pmt%3D1%26noa%3D0%26pg%3D2047675&_trksid=p2047675.c100005.m1851|~~
-* Speakers
-
 
 
 # Window
@@ -98,7 +96,7 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 |4|Spare|D|6|
 |5|Dehumidifier|E|10|
 |6||F|3|
-|7||G|10|
+|7|Outlet Babord Kitchen|G|10|
 |8||H|6|
 |9||I|sail lid|3|
 |10|big lids|J|3|
@@ -125,7 +123,7 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 ## 12V
 |Fuse #|Label|Pipe|
 |---|---|---|
-|1|Main|A|
+|1||A|
 |2|Anchor winch|B|
 |3|Autopilot|C|
 |4|Solcelle|D|
@@ -134,9 +132,9 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 |7|Motor switch|G|
 |8|Navigation Light|H|
 |9|Light Targa|I|
-|10||J|
-|11||K|
-|12||L|
+|10|Diesel Heater|J|
+|11|Media|K|
+|12|Main|L|
 
 ## 230V
 |Fuse #|Label|Pipe|Size|
@@ -156,6 +154,12 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 
 
 # Motor
+
+# Media
+https://www.aliexpress.com/item/1005001372935731.html?spm=a2g0o.order_list.order_list_main.5.63461802n5E2UQ
+https://www.aliexpress.com/item/1005003527516765.html?spm=a2g0o.order_list.order_list_main.10.63461802n5E2UQ
+https://www.aliexpress.com/item/1005001593655307.html?spm=a2g0o.order_list.order_list_main.20.63461802n5E2UQ
+
 
 # Openhabian
 MasterUser: oh_boat pwd:hollywood
