@@ -159,7 +159,21 @@ https://diy.stackexchange.com/questions/97447/what-insulation-materials-for-conv
 https://www.aliexpress.com/item/1005001372935731.html?spm=a2g0o.order_list.order_list_main.5.63461802n5E2UQ
 https://www.aliexpress.com/item/1005003527516765.html?spm=a2g0o.order_list.order_list_main.10.63461802n5E2UQ
 https://www.aliexpress.com/item/1005001593655307.html?spm=a2g0o.order_list.order_list_main.20.63461802n5E2UQ
+https://www.aliexpress.com/item/32884799945.html?spm=a2g0o.order_list.order_list_main.99.63461802n5E2UQ
+https://www.aliexpress.com/item/1005002234737399.html?spm=a2g0o.order_list.order_list_main.89.63461802n5E2UQ
+https://www.aliexpress.com/item/4000631332106.html?spm=a2g0o.order_list.order_list_main.124.63461802n5E2UQ
+https://www.aliexpress.com/item/32751659343.html?spm=a2g0o.order_list.order_list_main.129.63461802n5E2UQ
 
+|Channel|Source|
+|1   |Alexa|
+|2   |TV   |
+|3   |Aux  | 
+
+|Channel|Source|
+|1   |Mira|
+|2   |HDMI AUX   |
+|3   |Google Chrome Cast | 
+|4   |Free |
 
 # Openhabian
 MasterUser: oh_boat pwd:hollywood
