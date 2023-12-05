@@ -165,11 +165,13 @@ https://www.aliexpress.com/item/4000631332106.html?spm=a2g0o.order_list.order_li
 https://www.aliexpress.com/item/32751659343.html?spm=a2g0o.order_list.order_list_main.129.63461802n5E2UQ
 
 |Channel|Source|
+|----|------|
 |1   |Alexa|
 |2   |TV   |
 |3   |Aux  | 
 
 |Channel|Source|
+|----|------|
 |1   |Mira|
 |2   |HDMI AUX   |
 |3   |Google Chrome Cast | 
